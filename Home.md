@@ -7,7 +7,6 @@ This is a rough roadmap for the project, to serve as a guide of it's intended sc
 * Reference points for the style of docs we're **aiming to optimise for** - Prose based style. Single or multiple page docs. Examples: [Bootstrap](http://getbootstrap.com/), [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/), [Django REST framework](http://www.django-rest-framework.org).
 * Reference points for the style of docs we're **not aiming to optimise for** - API based style. Massive projects with multiple languages and/or versions. Examples: [JQuery API Guide](http://api.jquery.com/), [Python documentation](http://docs.python.org/3/)
 * Customisation is supported only at the theme level - we won't document or support a programmatic API.
-* Ideally a future version of MkDocs should include Mac and Windows installers.
 * Themes use Jinja2 for templates.  No other template engines will be supported.
 * Docs pages may be Markdown or HTML.  No other markup formats will be supported.
 * Markdown files will support [leading metadata](http://pythonhosted.org/Markdown/extensions/meta_data.html), which will be passed as context to the theme.  (Allows us to do nice stuff such as write custom themes that optionally include leading hero content if it has been specified in the Markdown meta data.)
@@ -21,3 +20,4 @@ This is a rough roadmap for the project, to serve as a guide of it's intended sc
   * Translations
   * Versioning
   * Documentation from code annotations
+* Ideally a future version of MkDocs should include Mac and Windows installers.
