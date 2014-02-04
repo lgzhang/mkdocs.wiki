@@ -10,6 +10,7 @@ This is a rough roadmap for the project, to serve as a guide of it's intended sc
 * Themes use Jinja2 for templates.  No other template engines will be supported.
 * Docs pages may be Markdown or HTML.  No other markup formats will be supported.
 * Markdown files will support [leading metadata](http://pythonhosted.org/Markdown/extensions/meta_data.html), which will be passed as context to the theme.  (Allows us to do nice stuff such as write custom themes that optionally include leading hero content if it has been specified in the Markdown meta data.)
+* Some page metadata will have particular MkDocs support, eg badges linking back to source files that relate to the docs, or overriding the title or meta description of a page.
 * The config will be passed as context to the theme.  (Allows us to do nice stuff such as write themes that can have behaviour that's specified in the config, such as specifying a project logo in the config that then gets included by the theme.)
 * Markdown files will support admonition, fenced code blocks, and tables.
 * 2 or 3 built-in themes will be supported - MkDocs, ReadTheDocs, and possibly one other.  The existing Bootswatch themes will be pushed into a separate repo as custom themes, although we will document them in the main docs describing how to install and use them.
