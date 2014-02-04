@@ -4,8 +4,8 @@ This is a rough roadmap for the project, to serve as a guide of it's intended sc
 
 * MkDocs is written in Python but is not aimed as being a 'documentation tool for Python' - the target audience should be any designer, technical writer or developer.
 * We will keep a narrow scope to the project, and focus on simplicity, speed and polish.
-* Reference points for the style of docs we're aiming to optimise for - Prose based style. Single or multiple page docs. [Bootstrap](http://getbootstrap.com/), [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/), [Django REST framework](http://www.django-rest-framework.org).
-* Reference points for the style of docs we're not aiming to optimise for - API based style. Massive projects with multiple languages and/or versions.  eg: [JQuery API Guide](http://api.jquery.com/), [Python documentation](http://docs.python.org/3/)
+* Reference points for the style of docs we're aiming to optimise for - Prose based style. Single or multiple page docs. Examples: [Bootstrap](http://getbootstrap.com/), [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/), [Django REST framework](http://www.django-rest-framework.org).
+* Reference points for the style of docs we're not aiming to optimise for - API based style. Massive projects with multiple languages and/or versions. Examples: [JQuery API Guide](http://api.jquery.com/), [Python documentation](http://docs.python.org/3/)
 * Customisation is supported only at the theme level - we won't document or support a programmatic API.
 * Ideally a future version of MkDocs should include Mac and Windows installers.
 * Themes use Jinja2 for templates.  No other template engines will be supported.
